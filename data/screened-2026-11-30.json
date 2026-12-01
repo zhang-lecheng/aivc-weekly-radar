@@ -360,21 +360,22 @@
   ],
   "one_line_question": "单细胞基础模型用高维值嵌入表示计数，到底需要多少维，网络实际在算什么？",
   "score_breakdown": {
-   "question_shift": 15,
-   "decision_or_experiment_shift": 11,
-   "information_shift": 8,
-   "evaluation_shift": 11,
-   "evidence_strength": 8,
-   "nontriviality": 3
+   "question_shift": 24,
+   "decision_or_experiment_shift": 12,
+   "information_shift": 10,
+   "evaluation_shift": 14,
+   "evidence_strength": 12,
+   "nontriviality": 4
   },
-  "confidence": "medium",
+  "confidence": "high",
   "category": "观察：架构必要性 / 归因审计",
   "relevance_to_project": "问题启发",
-  "summary_zh": "在受控 Transformer 中检验「计数需要多少维、网络算什么」：一个与宽基因身份主干分离的四维值通道几乎保留了全部掩码预测净增益，用一条直线替代预训练值曲线也几乎没有迁移损失；在评估的多个队列中，把检测到的基因值钳住仍在注释、表面蛋白预测与扰动位移一致性上保住大部分增益，与单分子计数的普遍性一致。一个结合无并列排名与细胞内标准化幅度的双特征编码器改进了受控重训练，并在移植到预训练 scGPT 上时保持注释能力。基因偏移与三个线性细胞级标量可近似掩码预测，并能预测计数稀释响应。匹配对照显示，归因、注意力、字典与探针读出可能只是在反映测序深度、基因频率、hub 度或迁移性很弱的方向。",
-  "evidence_limit": "bioRxiv v1 预印本，未经同行评审；全文未取到（仅摘要），受控 Transformer 的规模与预训练设置未核实；结论是「表示容量可能被高估」这一类解释性结论，尚未转化为可部署方法；未验证。",
+  "summary_zh": "在受控 Transformer 中检验「计数需要多少维、网络算什么」：一个与宽基因身份主干分离的四维值通道几乎保留了全部掩码预测净增益，用一条直线替代预训练值曲线也几乎没有迁移损失；在评估的多个队列中，把检测到的基因值钳住仍在注释、表面蛋白预测与扰动位移一致性上保住大部分增益，与单分子计数的普遍性一致。一个结合无并列排名与细胞内标准化幅度的双特征编码器改进了受控重训练，并在移植到预训练 scGPT 上时保持注释能力。基因偏移与三个线性细胞级标量可近似掩码预测，并能预测计数稀释响应。匹配对照显示，归因、注意力、字典与探针读出可能只是在反映测序深度、基因频率、hub 度或迁移性很弱的方向。全文核对：4 维值通道保留 95% 净增益；24 个留出 donor 注释保留 97–101%；3 标量白盒对 thinning 的 R²=0.78/0.81。",
+  "evidence_limit": "bioRxiv v1 预印本，未经同行评审/独立重复；全文已核对（v1，2026-11-26 posted），受控 Transformer 的规模与训练设置（6 层、宽 256、199,936 细胞、3 次独立运行）、预注册等价边界（注释 ±1.5 点、配对误差 ±1%）、59/24/40 个留出 donor 与 matched controls 均在正文报告；但代码仓库 zhang-lecheng/scfm-value-dimensions 目前仅 README（Coming soon）、processed summary tables 未发布，无法独立复跑；无湿实验或前瞻验证。",
   "recommended_action": "作为「基础模型容量归因」素材登记：评估领域里很多读出可能只是在反映技术性协变量。",
   "list_status": "observe",
-  "innovation_score": 56,
-  "observation_reason": "解释性发现扎实但属架构容量分析，未改变信息条件或评测目标，按观察区登记。"
+  "innovation_score": 76,
+  "observation_reason": "属表示容量与归因审计：全文核对后证据扎实（多队列、留出供体、预注册边界、匹配对照），但未改变任务/信息条件/评价目标，且代码与结果表未发布，按观察区登记。",
+  "revision_note": "2026-12-01 全文核对后由 56 上调至 76（bioRxiv v1 全文，见 evidence_limit）"
  }
 ]

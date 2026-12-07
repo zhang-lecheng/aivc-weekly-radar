@@ -19,3 +19,5 @@
 - [2026-11-23](weekly/2026-11-23.md)：主榜单 6 篇；最高分：Averaging in gene perturbation benchmarks hides perturbation-strength variation: Consequences for model evaluation（77）
 
 - [2026-11-30](weekly/2026-11-30.md)：主榜单 7 篇；最高分：Model evaluation metrics of Virtual Cell Challenge 2026（81）
+
+- [2026-12-07](weekly/2026-12-07.md)：主榜单 7 篇；最高分：Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction（87）

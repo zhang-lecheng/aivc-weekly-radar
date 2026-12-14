@@ -21,3 +21,5 @@
 - [2026-11-30](weekly/2026-11-30.md)：主榜单 7 篇；最高分：Model evaluation metrics of Virtual Cell Challenge 2026（81）
 
 - [2026-12-07](weekly/2026-12-07.md)：主榜单 7 篇；最高分：Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction（87）
+
+- [2026-12-14](weekly/2026-12-14.md)：主榜单 5 篇；最高分：Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models（85）
